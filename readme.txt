@@ -2,7 +2,7 @@
 Contributors: planeasoluciones
 Tags: mailpoet, bounces, imap, email, bounce handler
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 1.8.0
 Requires PHP: 8.2
 Requires Plugins: mailpoet
